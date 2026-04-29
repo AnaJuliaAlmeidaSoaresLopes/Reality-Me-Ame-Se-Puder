@@ -1,0 +1,360 @@
+/* ========================= */
+/* RESET E VARIÁVEIS        */
+/* ========================= */
+
+:root {
+    --rosa-principal: #ff6fa1;
+    --rosa-claro: #ffb3c6;
+    --rosa-pastel: #ffd6e8;
+    --amarelo-pastel: #fff1a8;
+    --amarelo-claro: #fff4b8;
+    --cinza-escuro: #6d6875;
+    --cinza-medio: #b5838d;
+    --branco: #ffffff;
+    --sombra: rgba(0, 0, 0, 0.1);
+    --sombra-hover: rgba(0, 0, 0, 0.15);
+    --transicao: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+/* ========================= */
+/* FONTES E BODY            */
+/* ========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Barlow', sans-serif;
+    background: linear-gradient(135deg, var(--rosa-pastel) 0%, var(--amarelo-claro) 100%);
+    min-height: 100vh;
+    line-height: 1.6;
+    color: var(--cinza-escuro);
+}
+
+/* ========================= */
+/* HEADER GERAL             */
+/* ========================= */
+
+header {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, var(--branco) 0%, rgba(255, 255, 255, 0.9) 100%);
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 4px 20px var(--sombra);
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: var(--rosa-principal);
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 4px rgba(255, 111, 161, 0.2);
+}
+
+header img {
+    width: 120px;
+    height: auto;
+    margin: 10px auto;
+    filter: drop-shadow(0 4px 8px rgba(255, 111, 161, 0.3));
+    transition: var(--transicao);
+}
+
+header img:hover {
+    transform: scale(1.05);
+}
+
+header a {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    text-decoration: none;
+}
+
+header button {
+    background: linear-gradient(135deg, var(--amarelo-pastel) 0%, var(--rosa-claro) 100%);
+    color: var(--rosa-principal);
+    border: 2px solid var(--rosa-principal);
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transicao);
+    box-shadow: 0 4px 15px var(--sombra);
+}
+
+header button:hover {
+    background: linear-gradient(135deg, var(--rosa-principal) 0%, var(--rosa-claro) 100%);
+    color: var(--branco);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px var(--sombra-hover);
+}
+
+/* ========================= */
+/* BANNER PRINCIPAL         */
+/* ========================= */
+
+.container-banner {
+    width: 95%;
+    max-width: 1200px;
+    height: 60vh;
+    min-height: 400px;
+    margin: 30px auto;
+    border-radius: 30px;
+    background-image: url("../imagens/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 8px 30px var(--sombra);
+    position: relative;
+    overflow: hidden;
+}
+
+.container-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255, 111, 161, 0.1) 0%, rgba(255, 241, 168, 0.1) 100%);
+    border-radius: 30px;
+}
+
+.container-banner:hover {
+    transform: scale(1.02);
+    transition: var(--transicao);
+}
+
+/* ========================= */
+/* BOTÕES DE NAVEGAÇÃO      */
+/* ========================= */
+
+.container-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.container-botoes a {
+    text-decoration: none;
+    transition: var(--transicao);
+}
+
+.container-botoes button {
+    background: linear-gradient(135deg, var(--branco) 0%, var(--amarelo-pastel) 100%);
+    color: var(--rosa-principal);
+    border: 2px solid var(--rosa-principal);
+    padding: 18px 35px;
+    border-radius: 35px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transicao);
+    box-shadow: 0 6px 20px var(--sombra);
+    position: relative;
+    overflow: hidden;
+}
+
+.container-botoes button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 111, 161, 0.2), transparent);
+    transition: var(--transicao);
+}
+
+.container-botoes button:hover::before {
+    left: 100%;
+}
+
+.container-botoes button:hover {
+    background: linear-gradient(135deg, var(--rosa-principal) 0%, var(--rosa-claro) 100%);
+    color: var(--branco);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 30px var(--sombra-hover);
+}
+
+/* ========================= */
+/* SEÇÃO SOBRE              */
+/* ========================= */
+
+.container-sobre {
+    text-align: center;
+   padding: 80px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container-sobre h2 {
+    font-size: 3rem;
+    color: var(--rosa-principal);
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(255, 111, 161, 0.2);
+    position: relative;
+}
+
+.container-sobre h2::after {
+    content: '💕';
+    position: absolute;
+    top: -10px;
+    right: -40px;
+    font-size: 1.5rem;
+    animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.container-sobre p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: var(--cinza-escuro);
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+/* ========================= */
+/* FOOTER                   */
+/* ========================= */
+
+footer {
+    background: linear-gradient(135deg, var(--rosa-principal) 0%, var(--rosa-claro) 100%);
+    color: var(--branco);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    font-weight: 500;
+    box-shadow: 0 -4px 20px var(--sombra);
+}
+
+footer::before {
+    content: '✨';
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+/* ========================= */
+/* RESPONSIVIDADE           */
+/* ========================= */
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .container-banner {
+        height: 40vh;
+        min-height: 300px;
+    }
+
+    .container-botoes {
+        gap: 15px;
+    }
+
+    .container-botoes button {
+        padding: 15px 25px;
+        font-size: 1rem;
+    }
+
+    .container-sobre h2 {
+        font-size: 2.2rem;
+    }
+
+    .container-sobre p {
+        font-size: 1.1rem;
+    }
+
+    header a {
+        position: static;
+        margin-bottom: 20px;
+    }
+
+    header button {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container-botoes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container-botoes button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .container-sobre h2 {
+        font-size: 1.8rem;
+    }
+
+    .container-sobre p {
+        font-size: 1rem;
+    }
+}
+
+/* ========================= */
+/* ANIMAÇÕES GERAIS         */
+/* ========================= */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container-sobre, .container-botoes, .container-banner {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* ========================= */
+/* UTILITÁRIOS              */
+/* ========================= */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ========================= */
+/* FOOTER                    */
+/* ========================= */
+
+footer{
+    background-color: #fff1a8;
+    text-align: center;
+    padding: 20px;
+    color: #ff6fa1;
+    font-weight: bold;
+}

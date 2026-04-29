@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro - Participantes</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+</head>
+<body>
+
+<header>
+    <h1>Cadastro de Participante</h1>
+    <a href="index.html"><button>Voltar</button></a>
+    <img src="./imagens/logo-coração.png" alt="logo coração">
+</header>
+
+<main>
+    <form id="formCadastro">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" min="18" required>
+
+        <label for="genero">Gênero:</label>
+        <select id="genero" required>
+            <option value="">Selecione</option>
+            <option>Feminino</option>
+            <option>Masculino</option>
+            <option>Não-binário</option>
+        </select>
+
+        <label for="sexualidade">Sexualidade:</label>
+        <select id="sexualidade" required>
+            <option value="">Selecione</option>
+            <option>Heterossexual</option>
+            <option>Homossexual</option>
+            <option>Bissexual</option>
+            <option>Panssexual</option>
+            <option>Assexual</option>
+            <option>Outro</option>
+        </select>
+
+        <label for="estado">Estado:</label>
+        <select id="estado" required>
+            <option value="">Selecione</option>
+            <option>Acre</option>
+            <option>Alagoas</option>
+            <option>Amapá</option>
+            <option>Amazonas</option>
+            <option>Bahia</option>
+            <option>Ceará</option>
+            <option>Distrito Federal</option>
+            <option>Espírito Santo</option>
+            <option>Goiás</option>
+            <option>Maranhão</option>
+            <option>Mato Grosso</option>
+            <option>Mato Grosso do Sul</option>
+            <option>Minas Gerais</option>
+            <option>Pará</option>
+            <option>Paraíba</option>
+            <option>Paraná</option>
+            <option>Pernambuco</option>
+            <option>Piauí</option>
+            <option>Rio de Janeiro</option>
+            <option>Rio Grande do Norte</option>
+            <option>Rio Grande do Sul</option>
+            <option>Rondônia</option>
+            <option>Roraima</option>
+            <option>Santa Catarina</option>
+            <option>São Paulo</option>
+            <option>Sergipe</option>
+            <option>Tocantins</option>
+        </select>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <p id="mensagemFinal" style="display:none; margin-top:20px; font-weight:bold; color:#ff6fa1;">
+        Aguarde nosso contato, boa sorte 💕
+    </p>
+
+    <section style="margin-top:30px;">
+        <h2>Participantes cadastrados</h2>
+        <div id="listaParticipantes"></div>
+    </section>
+</main>
+
+<script src="cadastro.js"></script>
+</body>
+</html>

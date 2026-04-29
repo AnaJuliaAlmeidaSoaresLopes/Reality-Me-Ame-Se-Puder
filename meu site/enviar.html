@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Enviar para ADM</title>
+    <link rel="stylesheet" href="css/enviar.css">
+</head>
+<body>
+
+<header>
+    <h1>Enviar Conteúdo ao Administrador</h1>
+    <a href="index.html"><button>Voltar</button></a>
+    <img src="./imagens/logo-coração.png" alt="logo coração">
+</header>
+
+<main>
+    <section class="form-enviar">
+        <h2>Enviar ideia de encontro</h2>
+        <form id="formEnviar">
+            <label>Seu Nome:</label>
+            <input type="text" id="nomeEnviar" required>
+
+            <label>Ideia de Encontro:</label>
+            <input type="text" id="ideiaEnviar" required>
+
+            <label>Mensagem:</label>
+            <textarea id="mensagemEnviar" rows="6" required></textarea>
+
+            <label>Anexar Arquivo:</label>
+            <input type="file" id="arquivoEnviar">
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="statusEnvio" style="display:none; color:#007700;"></p>
+    </section>
+
+    <section class="admin-participantes">
+        <h2>Área do Owner - Ver inscrições</h2>
+        <div>
+            <label for="senhaAdmin">Senha admin:</label>
+            <input id="senhaAdmin" type="password" placeholder="Digite a senha" />
+            <button id="btnVerInscricoes">Mostrar inscrições</button>
+        </div>
+
+        <div id="listaParticipantes" style="margin-top: 20px;"></div>
+    </section>
+</main>
+
+<script src="enviar.js"></script>
+</body>
+</html>

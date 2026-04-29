@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Comentários</title>
+    <link rel="stylesheet" href="css/comentarios.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Comentários</h1>
+    <a href="index.html">
+        <button>Voltar</button>
+    </a>
+
+    <img src="./imagens/logo-coração.png" alt="logo coração">
+    
+</header>
+
+<main>
+
+    <form id="formComentario">
+        <label>Seu nome:</label>
+        <input type="text" id="nome" required>
+
+        <label>Seu comentário:</label>
+        <textarea id="textoComentario" required></textarea>
+
+        <button type="submit">Publicar</button>
+    </form>
+
+    <div id="listaComentarios"></div>
+
+</main>
+
+<script src="comen-novo.js"></script>
+
+</body>
+</html>
